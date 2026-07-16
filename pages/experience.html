@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Masood - Professional Experience and Career Timeline">
+    <meta name="keywords" content="Experience, Career, Work History, Professional">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <title>Experience - Muhammad Masood</title>
+    
+    <style>
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+
+        .timeline-item {
+            margin-bottom: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .timeline-item:nth-child(even) {
+            direction: rtl;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            direction: ltr;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: calc(50% - 15px);
+            width: 30px;
+            height: 30px;
+            background: var(--primary);
+            border: 3px solid var(--dark-bg);
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        .timeline-content {
+            background: rgba(99, 102, 241, 0.05);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 2rem;
+            transition: var(--transition);
+        }
+
+        .timeline-content:hover {
+            border-color: var(--primary);
+            background: rgba(99, 102, 241, 0.08);
+            transform: translateY(-5px);
+        }
+
+        .timeline-year {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-company {
+            color: var(--secondary);
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .timeline-desc {
+            color: var(--gray-text);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .timeline-badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .timeline-item:nth-child(even) {
+                direction: ltr;
+            }
+
+            .timeline-dot {
+                left: 14px;
+            }
+
+            .timeline-content {
+                margin-left: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="nav-logo"><a href="../index.html">MM</a></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="ai.html">AI & Automation</a></li>
+                <li><a href="experience.html" class="active">Experience</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container" style="max-width: 1280px; margin: 0 auto; padding: 4rem 1.5rem;">
+        <h1 class="section-title fade-in-up">Professional Experience</h1>
+
+        <div class="timeline fade-in-up">
+            <!-- Experience 1 -->
+            <div class="timeline-item" style="position: relative;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2024 - Present</div>
+                    <div class="timeline-title">Senior Flutter Developer</div>
+                    <div class="timeline-company">TechStart Solutions</div>
+                    <p class="timeline-desc">
+                        Leading mobile development projects, mentoring junior developers, and implementing best practices in Flutter architecture.
+                    </p>
+                    <div class="timeline-skills">
+                        <span class="timeline-badge">Flutter</span>
+                        <span class="timeline-badge">Dart</span>
+                        <span class="timeline-badge">Firebase</span>
+                        <span class="timeline-badge">Leadership</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 2 -->
+            <div class="timeline-item" style="position: relative;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2023 - 2024</div>
+                    <div class="timeline-title">Full Stack Developer</div>
+                    <div class="timeline-company">Digital Innovation Labs</div>
+                    <p class="timeline-desc">
+                        Developed web and mobile applications, implemented database solutions, and optimized application performance for better user experience.
+                    </p>
+                    <div class="timeline-skills">
+                        <span class="timeline-badge">JavaScript</span>
+                        <span class="timeline-badge">React</span>
+                        <span class="timeline-badge">Node.js</span>
+                        <span class="timeline-badge">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 3 -->
+            <div class="timeline-item" style="position: relative;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2022 - 2023</div>
+                    <div class="timeline-title">Junior Web Developer</div>
+                    <div class="timeline-company">Creative Web Agency</div>
+                    <p class="timeline-desc">
+                        Built responsive websites, collaborated with design teams, and maintained client websites. Learned modern web development practices.
+                    </p>
+                    <div class="timeline-skills">
+                        <span class="timeline-badge">HTML/CSS</span>
+                        <span class="timeline-badge">JavaScript</span>
+                        <span class="timeline-badge">jQuery</span>
+                        <span class="timeline-badge">PHP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 4 -->
+            <div class="timeline-item" style="position: relative;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2021 - 2022</div>
+                    <div class="timeline-title">Freelance Developer</div>
+                    <div class="timeline-company">Self-employed</div>
+                    <p class="timeline-desc">
+                        Worked on various projects including website development, mobile apps, and consulting. Managed client relationships and project deliverables.
+                    </p>
+                    <div class="timeline-skills">
+                        <span class="timeline-badge">Full Stack</span>
+                        <span class="timeline-badge">Freelance</span>
+                        <span class="timeline-badge">Client Management</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 5 -->
+            <div class="timeline-item" style="position: relative;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2020 - 2021</div>
+                    <div class="timeline-title">Intern - Web Development</div>
+                    <div class="timeline-company">Innovation Hub</div>
+                    <p class="timeline-desc">
+                        Started journey in web development, learned from experienced developers, and contributed to small projects.
+                    </p>
+                    <div class="timeline-skills">
+                        <span class="timeline-badge">HTML</span>
+                        <span class="timeline-badge">CSS</span>
+                        <span class="timeline-badge">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Skills</h3>
+                <ul>
+                    <li><a href="skills.html">All Skills</a></li>
+                    <li><a href="ai.html">AI & Automation</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:masoodachakzai4@gmail.com">Email</a></li>
+                    <li><a href="https://wa.me/03079975675" target="_blank">WhatsApp</a></li>
+                    <li><a href="https://github.com/masoodachakzai4-ui" target="_blank">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Muhammad Masood. All rights reserved. Built with <i class="fas fa-heart" style="color: var(--secondary);"></i></p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

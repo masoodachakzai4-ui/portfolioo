@@ -1,0 +1,60 @@
+# Robots.txt for Muhammad Masood Portfolio
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+# Crawl delay
+Crawl-delay: 1
+
+# Request rate
+Request-rate: 1/10s
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://masood-portfolio.com/sitemap.xml
+Disallow: /private/
+Disallow: /*.php$
+Disallow: /temp/
+
+# Crawl delay (milliseconds)
+Crawl-delay: 1
+
+# Request rate
+Request-rate: 1/10s
+
+# XML Sitemap
+Sitemap: https://masood.dev/sitemap.xml
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: DotBot
+Disallow: /
